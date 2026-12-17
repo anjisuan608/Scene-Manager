@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="manage"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_manage"
+        android:shortcutShortLabel="@string/shortcut_manage_short"
+        android:shortcutLongLabel="@string/shortcut_manage_long">
+        <intent
+            android:action="org.anjisuan608.scene.ACTION_OPEN_TAB"
+            android:targetPackage="org.anjisuan608.scene"
+            android:targetClass="org.anjisuan608.scene.MainActivity">
+            <extra
+                android:name="target_tab"
+                android:value="manage" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="tools"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_tools"
+        android:shortcutShortLabel="@string/shortcut_tools_short"
+        android:shortcutLongLabel="@string/shortcut_tools_long">
+        <intent
+            android:action="org.anjisuan608.scene.ACTION_OPEN_TAB"
+            android:targetPackage="org.anjisuan608.scene"
+            android:targetClass="org.anjisuan608.scene.MainActivity">
+            <extra
+                android:name="target_tab"
+                android:value="tools" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="settings"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_settings"
+        android:shortcutShortLabel="@string/shortcut_settings_short"
+        android:shortcutLongLabel="@string/shortcut_settings_long">
+        <intent
+            android:action="org.anjisuan608.scene.ACTION_OPEN_TAB"
+            android:targetPackage="org.anjisuan608.scene"
+            android:targetClass="org.anjisuan608.scene.MainActivity">
+            <extra
+                android:name="target_tab"
+                android:value="settings" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="about"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_about"
+        android:shortcutShortLabel="@string/shortcut_about_short"
+        android:shortcutLongLabel="@string/shortcut_about_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="org.anjisuan608.scene"
+            android:targetClass="org.anjisuan608.scene.AboutActivity" />
+    </shortcut>
+</shortcuts>

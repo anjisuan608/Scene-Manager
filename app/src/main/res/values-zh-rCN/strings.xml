@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">Scene 管理器</string>
+    <string name="title_about">关于</string>
+    <string name="title_advanced">高级</string>
+
+    <!-- Tabs & Shortcuts -->
+    <string name="tab_home">主页</string>
+    <string name="tab_manage">管理</string>
+    <string name="tab_tools">工具</string>
+    <string name="tab_settings">设置</string>
+    <string name="shortcut_manage_short">管理</string>
+    <string name="shortcut_manage_long">打开管理页</string>
+    <string name="shortcut_tools_short">工具</string>
+    <string name="shortcut_tools_long">打开工具页</string>
+    <string name="shortcut_settings_short">设置</string>
+    <string name="shortcut_settings_long">打开设置页</string>
+    <string name="shortcut_about_short">关于</string>
+    <string name="shortcut_about_long">关于 Scene Manager</string>
+
+    <!-- Common -->
+    <string name="action_back">返回</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_reset">重置</string>
+    <string name="action_open">打开</string>
+    <string name="action_more">更多</string>
+    <string name="unknown">未知</string>
+
+    <!-- Home -->
+    <string name="home_welcome">欢迎使用 Scene 管理器</string>
+    <string name="home_subtitle">基于 Shizuku 的 Scene 辅助管理工具</string>
+    <string name="home_manage_desc">Scene 与 Shizuku 管理</string>
+    <string name="home_tools_desc">scene-daemon 状态管理</string>
+    <string name="home_settings_desc">主题、语言与高级选项</string>
+    <string name="home_about_desc">仓库、协议与合规说明</string>
+
+    <!-- Shizuku Status & Banner -->
+    <string name="shizuku_status_not_installed">未安装</string>
+    <string name="shizuku_status_not_running">未运行</string>
+    <string name="shizuku_status_unauthorized">已运行，未授权</string>
+    <string name="shizuku_status_authorized">已授权</string>
+    <string name="shizuku_banner_not_installed">未检测到 Shizuku，部分高级管理功能不可用。</string>
+    <string name="shizuku_banner_not_running">Shizuku 未激活（服务未运行），请先前往 Shizuku 启动服务。</string>
+    <string name="shizuku_banner_unauthorized">Shizuku 已运行但尚未授权本应用，点击下方按钮发起授权。</string>
+    <string name="shizuku_grant_now">立即授权</string>
+    <string name="shizuku_open_app">前往 Shizuku</string>
+    <string name="shizuku_need_auth">请先激活并授权 Shizuku</string>
+    <string name="shizuku_cannot_open">无法打开 Shizuku，请先安装或手动打开</string>
+
+    <!-- Manage -->
+    <string name="manage_package_label">包名：%1$s</string>
+    <string name="manage_custom_pkg_need_shizuku">自定义包名需要 Shizuku 授权后查询</string>
+    <string name="manage_status_error">状态：%1$s</string>
+    <string name="manage_status_installed">状态：已安装 · 版本 %1$s</string>
+    <string name="manage_status_not_installed">状态：未安装</string>
+    <string name="manage_open_failed">无法打开该应用（未安装或无启动入口）</string>
+    <string name="manage_launch">启动</string>
+    <string name="manage_app_info">应用信息</string>
+    <string name="manage_app_info_failed">无法打开系统应用信息</string>
+    <string name="manage_force_stop">强行停止</string>
+    <string name="manage_force_stop_need_shizuku">强行停止需要获得 Shizuku 授权</string>
+    <string name="manage_force_stop_ok">已强行停止</string>
+    <string name="manage_uninstall">卸载</string>
+    <string name="manage_uninstall_dialog_failed">无法拉起系统卸载界面</string>
+    <string name="manage_clear_data">清除数据</string>
+    <string name="manage_clear_data_need_shizuku">清除数据需要获得 Shizuku 授权</string>
+    <string name="manage_website">官网</string>
+    <string name="manage_download">下载</string>
+    <string name="manage_copy_link">复制链接</string>
+    <string name="manage_browser_failed">无法打开浏览器</string>
+    <string name="manage_link_copied">已复制官网链接</string>
+    <string name="manage_download_link_copied">已复制下载链接</string>
+    <string name="manage_shizuku_version_installed">版本：%1$s</string>
+    <string name="manage_shizuku_version_not_installed">版本：未安装</string>
+    <string name="manage_shizuku_state_line">运行状态：%1$s · %2$s</string>
+    <string name="manage_request_auth">申请授权</string>
+    <string name="manage_install_shizuku_first">请先安装 Shizuku</string>
+    <string name="manage_start_shizuku_first">Shizuku 服务未运行，请先打开 Shizuku 激活</string>
+    <string name="manage_dev_options">开发人员选项</string>
+    <string name="manage_dev_options_failed">无法打开开发人员选项</string>
+    <string name="manage_confirm_uninstall_title">确认卸载</string>
+    <string name="manage_confirm_uninstall_msg">确定要通过 Shizuku 卸载 %1$s 吗？</string>
+    <string name="manage_confirm_clear_title">确认清除数据</string>
+    <string name="manage_confirm_clear_msg">确定要通过 Shizuku 清除 %1$s 的全部应用数据吗？此操作不可恢复。</string>
+    <string name="manage_action_failed">操作失败</string>
+
+    <!-- Tools -->
+    <string name="tools_loading">正在读取文件状态…</string>
+    <string name="tools_file_exists">文件状态：存在</string>
+    <string name="tools_file_missing">文件状态：不存在</string>
+    <string name="tools_owner">所有者：%1$s</string>
+    <string name="tools_group">所属组：%1$s</string>
+    <string name="tools_rwx">rwx 权限：所有者(%1$s) / 所属组(%2$s) / 其他(%3$s)</string>
+    <string name="tools_delete_file">删除文件</string>
+    <string name="tools_write_empty">写空文件</string>
+    <string name="tools_confirm_delete_title">确认删除文件</string>
+    <string name="tools_confirm_delete_msg">确定要删除 %1$s 吗？</string>
+    <string name="tools_confirm_write_title">确认写空文件</string>
+    <string name="tools_confirm_write_msg">将在 %1$s 创建空文件（若已存在则清空覆写），确定继续吗？</string>
+    <string name="tools_deleted_ok">已删除文件</string>
+    <string name="tools_written_ok">已写入空文件</string>
+
+    <!-- Settings -->
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_desc_q">默认跟随系统（Android 10+）</string>
+    <string name="settings_theme_desc_legacy">当前设备为 Android 8.0–9.0，跟随系统将回退为浅色模式</string>
+    <string name="settings_theme_system">跟随系统（Android 10+）</string>
+    <string name="settings_theme_light">浅色模式</string>
+    <string name="settings_theme_dark">深色模式</string>
+    <string name="settings_color">颜色</string>
+    <string name="settings_color_default">默认（薄荷绿）</string>
+    <string name="settings_color_system">跟随系统（Android 12+）</string>
+    <string name="settings_color_custom">自定义（哈希颜色）</string>
+    <string name="settings_color_hex_label">哈希颜色（如 #006C4C）</string>
+    <string name="settings_color_hex_invalid">请输入 6 位十六进制颜色，例如 #006C4C</string>
+    <string name="settings_color_apply">应用</string>
+    <string name="settings_oled_black">OLED 纯黑模式</string>
+    <string name="settings_oled_black_desc">仅在深色模式下有效</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_language_desc">应用内语言选择（支持与系统语言设置同步）</string>
+    <string name="settings_language_system">跟随系统</string>
+    <string name="settings_language_zh_cn">简体中文 (zh-CN)</string>
+    <string name="settings_language_zh_tw">繁體中文（台灣）(zh-TW)</string>
+    <string name="settings_language_zh_hk">繁體中文（香港）(zh-HK)</string>
+    <string name="settings_language_en_us">English (en-US)</string>
+    <string name="settings_language_android_picker">打开系统语言设置</string>
+    <string name="settings_advanced">高级</string>
+    <string name="settings_advanced_desc">自定义 Scene 包名（当前：%1$s）</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_desc">合规信息、GitHub 仓库与 MIT 许可证</string>
+
+    <!-- Advanced -->
+    <string name="advanced_custom_pkg_title">自定义 Scene 包名</string>
+    <string name="advanced_custom_pkg_desc">修改后，应用检测、up.sh 脚本路径以及卸载/清除数据等操作均会使用该包名。</string>
+    <string name="advanced_pkg_label">Scene 包名</string>
+    <string name="advanced_pkg_invalid">包名格式不合法，请输入如 com.omarea.vtools 的标准包名</string>
+    <string name="advanced_pkg_saved">已保存包名：%1$s</string>
+    <string name="advanced_pkg_reset">已重置为默认包名</string>
+
+    <!-- About -->
+    <string name="about_version">版本 %1$s (%2$d)</string>
+    <string name="about_compliance_title">合规声明</string>
+    <string name="about_compliance_desc">本项目为独立开源工具，与 Scene 及 嘟嘟斯基 无任何关联。</string>
+    <string name="about_github">GitHub 仓库</string>
+    <string name="about_license">开源许可证</string>
+</resources>
