@@ -489,7 +489,7 @@ private fun OutlinedGroupBox(
                 .border(
                     width = 1.dp,
                     color = MaterialTheme.colorScheme.outlineVariant,
-                    shape = RoundedCornerShape(12.dp)
+                    shape = RoundedCornerShape(16.dp)
                 )
                 .padding(horizontal = 12.dp, vertical = 10.dp)
         ) {
@@ -498,7 +498,7 @@ private fun OutlinedGroupBox(
         Text(
             text = title,
             style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            color = MaterialTheme.colorScheme.primary,
             modifier = Modifier
                 .padding(start = 14.dp)
                 .background(MaterialTheme.colorScheme.surfaceContainerLow)

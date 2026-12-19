@@ -39,6 +39,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -170,7 +171,11 @@ private fun MainScreen(
                                 stringResource(selectedTab.labelRes)
                             }
                         )
-                    }
+                    },
+                    colors = TopAppBarDefaults.topAppBarColors(
+                        containerColor = androidx.compose.material3.MaterialTheme.colorScheme.surface,
+                        scrolledContainerColor = androidx.compose.material3.MaterialTheme.colorScheme.surfaceContainer
+                    )
                 )
             },
             snackbarHost = { SnackbarHost(hostState = snackbarHostState) },

@@ -121,10 +121,10 @@
     <string name="settings_language">Language</string>
     <string name="settings_language_desc">In-app selector &amp; Android system language sync</string>
     <string name="settings_language_system">Follow System</string>
-    <string name="settings_language_zh_cn">简体中文 (zh-CN)</string>
-    <string name="settings_language_zh_tw">繁體中文（台灣）(zh-TW)</string>
-    <string name="settings_language_zh_hk">繁體中文（香港）(zh-HK)</string>
-    <string name="settings_language_en_us">English (en-US)</string>
+    <string name="settings_language_zh_cn">简体中文 (中国) (zh-CN)</string>
+    <string name="settings_language_zh_tw">繁體中文 (中國台灣) (zh-TW)</string>
+    <string name="settings_language_zh_hk">繁體中文 (中國香港) (zh-HK)</string>
+    <string name="settings_language_en_us">English (United States) (en-US)</string>
     <string name="settings_language_android_picker">Open System Language Settings</string>
     <string name="settings_advanced">Advanced</string>
     <string name="settings_advanced_desc">Custom Scene package name (%1$s)</string>

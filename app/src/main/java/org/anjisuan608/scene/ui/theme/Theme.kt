@@ -4,8 +4,10 @@ import android.app.Activity
 import android.graphics.Color as AndroidColor
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -18,11 +20,20 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.unit.dp
 import androidx.core.graphics.ColorUtils
 import androidx.core.view.WindowCompat
 import org.anjisuan608.scene.data.AppPreferences
 import org.anjisuan608.scene.data.ColorMode
 import org.anjisuan608.scene.data.ThemeMode
+
+private val ExpressiveShapes = Shapes(
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(18.dp),
+    large = RoundedCornerShape(24.dp),
+    extraLarge = RoundedCornerShape(32.dp)
+)
 
 private val MintDarkColorScheme = darkColorScheme(
     primary = MintDarkPrimary,
@@ -42,7 +53,14 @@ private val MintDarkColorScheme = darkColorScheme(
     surface = MintDarkSurface,
     onSurface = MintDarkOnSurface,
     surfaceVariant = MintDarkSurfaceVariant,
-    onSurfaceVariant = MintDarkOnSurfaceVariant
+    onSurfaceVariant = MintDarkOnSurfaceVariant,
+    outline = MintDarkOutline,
+    outlineVariant = MintDarkOutlineVariant,
+    surfaceContainerLowest = MintDarkSurfaceContainerLowest,
+    surfaceContainerLow = MintDarkSurfaceContainerLow,
+    surfaceContainer = MintDarkSurfaceContainer,
+    surfaceContainerHigh = MintDarkSurfaceContainerHigh,
+    surfaceContainerHighest = MintDarkSurfaceContainerHighest
 )
 
 private val MintLightColorScheme = lightColorScheme(
@@ -63,7 +81,14 @@ private val MintLightColorScheme = lightColorScheme(
     surface = MintLightSurface,
     onSurface = MintLightOnSurface,
     surfaceVariant = MintLightSurfaceVariant,
-    onSurfaceVariant = MintLightOnSurfaceVariant
+    onSurfaceVariant = MintLightOnSurfaceVariant,
+    outline = MintLightOutline,
+    outlineVariant = MintLightOutlineVariant,
+    surfaceContainerLowest = MintLightSurfaceContainerLowest,
+    surfaceContainerLow = MintLightSurfaceContainerLow,
+    surfaceContainer = MintLightSurfaceContainer,
+    surfaceContainerHigh = MintLightSurfaceContainerHigh,
+    surfaceContainerHighest = MintLightSurfaceContainerHighest
 )
 
 private fun hslColor(hue: Float, sat: Float, light: Float): Color {
@@ -72,7 +97,7 @@ private fun hslColor(hue: Float, sat: Float, light: Float): Color {
 }
 
 private fun contrastOn(bg: Color): Color {
-    return if (ColorUtils.calculateLuminance(bg.toArgb()) > 0.4) Color(0xFF191C1A) else Color.White
+    return if (ColorUtils.calculateLuminance(bg.toArgb()) > 0.4) Color(0xFF171D19) else Color.White
 }
 
 private fun buildCustomColorScheme(hex: String, darkTheme: Boolean): ColorScheme {
@@ -109,15 +134,26 @@ private fun buildCustomColorScheme(hex: String, darkTheme: Boolean): ColorScheme
             surface = MintDarkSurface,
             onSurface = MintDarkOnSurface,
             surfaceVariant = MintDarkSurfaceVariant,
-            onSurfaceVariant = MintDarkOnSurfaceVariant
+            onSurfaceVariant = MintDarkOnSurfaceVariant,
+            outline = MintDarkOutline,
+            outlineVariant = MintDarkOutlineVariant,
+            surfaceContainerLowest = MintDarkSurfaceContainerLowest,
+            surfaceContainerLow = MintDarkSurfaceContainerLow,
+            surfaceContainer = MintDarkSurfaceContainer,
+            surfaceContainerHigh = MintDarkSurfaceContainerHigh,
+            surfaceContainerHighest = MintDarkSurfaceContainerHighest
         )
     } else {
-        val primary = hslColor(hue, sat, hsl[2].coerceIn(0.30f, 0.48f))
+        val primary = hslColor(hue, sat, hsl[2].coerceIn(0.30f, 0.46f))
         val primaryContainer = hslColor(hue, (sat * 0.85f).coerceAtMost(0.85f), 0.88f)
-        val secondary = hslColor(hue, (sat * 0.45f).coerceAtMost(0.45f), 0.40f)
+        val secondary = hslColor(hue, (sat * 0.45f).coerceAtMost(0.45f), 0.38f)
         val secondaryContainer = hslColor(hue, (sat * 0.45f).coerceAtMost(0.45f), 0.88f)
-        val tertiary = hslColor(hue + 35f, (sat * 0.5f).coerceAtMost(0.55f), 0.42f)
+        val tertiary = hslColor(hue + 35f, (sat * 0.5f).coerceAtMost(0.55f), 0.40f)
         val tertiaryContainer = hslColor(hue + 35f, (sat * 0.5f).coerceAtMost(0.55f), 0.88f)
+        val tintedBg = hslColor(hue, (sat * 0.16f).coerceAtMost(0.14f), 0.955f)
+        val tintedContainer = hslColor(hue, (sat * 0.18f).coerceAtMost(0.16f), 0.925f)
+        val tintedContainerHigh = hslColor(hue, (sat * 0.18f).coerceAtMost(0.16f), 0.895f)
+        val tintedContainerHighest = hslColor(hue, (sat * 0.18f).coerceAtMost(0.16f), 0.865f)
         lightColorScheme(
             primary = primary,
             onPrimary = contrastOn(primary),
@@ -131,12 +167,19 @@ private fun buildCustomColorScheme(hex: String, darkTheme: Boolean): ColorScheme
             onTertiary = contrastOn(tertiary),
             tertiaryContainer = tertiaryContainer,
             onTertiaryContainer = contrastOn(tertiaryContainer),
-            background = MintLightBackground,
+            background = tintedBg,
             onBackground = MintLightOnBackground,
-            surface = MintLightSurface,
+            surface = tintedBg,
             onSurface = MintLightOnSurface,
-            surfaceVariant = MintLightSurfaceVariant,
-            onSurfaceVariant = MintLightOnSurfaceVariant
+            surfaceVariant = tintedContainerHighest,
+            onSurfaceVariant = MintLightOnSurfaceVariant,
+            outline = MintLightOutline,
+            outlineVariant = MintLightOutlineVariant,
+            surfaceContainerLowest = Color.White,
+            surfaceContainerLow = Color.White,
+            surfaceContainer = tintedContainer,
+            surfaceContainerHigh = tintedContainerHigh,
+            surfaceContainerHighest = tintedContainerHighest
         )
     }
 }
@@ -206,6 +249,7 @@ fun SceneManagerTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
+        shapes = ExpressiveShapes,
         content = content
     )
 }

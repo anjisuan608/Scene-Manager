@@ -121,10 +121,10 @@
     <string name="settings_language">語言</string>
     <string name="settings_language_desc">應用程式內語言選擇（支援與系統語言設定同步）</string>
     <string name="settings_language_system">跟隨系統</string>
-    <string name="settings_language_zh_cn">简体中文 (zh-CN)</string>
-    <string name="settings_language_zh_tw">繁體中文（台灣）(zh-TW)</string>
-    <string name="settings_language_zh_hk">繁體中文（香港）(zh-HK)</string>
-    <string name="settings_language_en_us">English (en-US)</string>
+    <string name="settings_language_zh_cn">简体中文 (中国) (zh-CN)</string>
+    <string name="settings_language_zh_tw">繁體中文 (中國台灣) (zh-TW)</string>
+    <string name="settings_language_zh_hk">繁體中文 (中國香港) (zh-HK)</string>
+    <string name="settings_language_en_us">English (United States) (en-US)</string>
     <string name="settings_language_android_picker">開啟系統語言設定</string>
     <string name="settings_advanced">進階</string>
     <string name="settings_advanced_desc">自訂 Scene 套件名稱（目前：%1$s）</string>
