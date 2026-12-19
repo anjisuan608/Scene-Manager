@@ -3,6 +3,8 @@ package org.anjisuan608.scene.ui.screens
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -47,6 +49,7 @@ import org.anjisuan608.scene.shizuku.DaemonFileState
 import org.anjisuan608.scene.shizuku.ShizukuHelper
 import org.anjisuan608.scene.shizuku.ShizukuStatus
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun ToolsScreen(
     onShowMessage: (String) -> Unit,
@@ -166,7 +169,11 @@ fun ToolsScreen(
                         }
                     }
 
-                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    FlowRow(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
                         Button(
                             onClick = { confirmAction = DaemonConfirmAction.DELETE },
                             enabled = shizukuStatus == ShizukuStatus.AUTHORIZED && fileState.exists,
@@ -177,7 +184,11 @@ fun ToolsScreen(
                         ) {
                             Icon(Icons.Rounded.DeleteForever, null, Modifier.size(18.dp))
                             Spacer(Modifier.size(6.dp))
-                            Text(stringResource(R.string.tools_delete_file))
+                            Text(
+                                text = stringResource(R.string.tools_delete_file),
+                                maxLines = 1,
+                                softWrap = false
+                            )
                         }
 
                         FilledTonalButton(
@@ -186,7 +197,11 @@ fun ToolsScreen(
                         ) {
                             Icon(Icons.Rounded.Create, null, Modifier.size(18.dp))
                             Spacer(Modifier.size(6.dp))
-                            Text(stringResource(R.string.tools_write_empty))
+                            Text(
+                                text = stringResource(R.string.tools_write_empty),
+                                maxLines = 1,
+                                softWrap = false
+                            )
                         }
                     }
                 }
